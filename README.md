@@ -2,6 +2,8 @@
 
 A .NET 10 command-line tool for translating Unity TextAsset JSON files that you own or are authorized to modify. It does not download games, inspect files outside the input folder, or modify source files.
 
+For a concise project overview and code map, see [docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md).
+
 ## Requirements
 
 - .NET SDK 10.
