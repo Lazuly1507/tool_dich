@@ -1,0 +1,14 @@
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\bin\Release\net10.0\UnityTextAssetTranslator.exe
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\bin\Release\net10.0\UnityTextAssetTranslator.deps.json
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\bin\Release\net10.0\UnityTextAssetTranslator.runtimeconfig.json
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\bin\Release\net10.0\UnityTextAssetTranslator.dll
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\bin\Release\net10.0\UnityTextAssetTranslator.pdb
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\UnityTextAssetTranslator.GeneratedMSBuildEditorConfig.editorconfig
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\UnityTextAssetTranslator.AssemblyInfoInputs.cache
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\UnityTextAssetTranslator.AssemblyInfo.cs
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\UnityTextAssetTranslator.csproj.CoreCompileInputs.cache
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\UnityTextAssetTranslator.dll
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\refint\UnityTextAssetTranslator.dll
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\UnityTextAssetTranslator.pdb
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\UnityTextAssetTranslator.genruntimeconfig.cache
+E:\lazul\Desktop\cong cu dich game va file mau de test\unity-textasset-translator\src\UnityTextAssetTranslator\obj\Release\net10.0\ref\UnityTextAssetTranslator.dll

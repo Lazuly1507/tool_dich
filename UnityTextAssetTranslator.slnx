@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UnityTextAssetTranslator/UnityTextAssetTranslator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UnityTextAssetTranslator.Tests/UnityTextAssetTranslator.Tests.csproj" />
+  </Folder>
+</Solution>
